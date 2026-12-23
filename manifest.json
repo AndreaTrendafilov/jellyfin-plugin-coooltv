@@ -8,12 +8,12 @@
     "category": "Live TV",
     "versions": [
       {
-        "version": "1.0.0.0",
-        "changelog": "Initial coool.tv Live TV plugin.",
+        "version": "1.0.1.0",
+        "changelog": "Load the settings page script the way Jellyfin 12 expects.",
         "targetAbi": "12.0.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/AndreaTrendafilov/jellyfin-plugin-coooltv/main/coooltv-jellyfin.zip",
-        "checksum": "35fae16f6ba64f5291ad34360ea3c2f8",
-        "timestamp": "2026-12-23 17:21:59"
+        "checksum": "0b0d2465543ece89fbd3164436745421",
+        "timestamp": "2026-12-23 17:27:03"
       }
     ]
   }
