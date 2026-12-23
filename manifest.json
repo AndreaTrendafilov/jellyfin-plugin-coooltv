@@ -8,6 +8,14 @@
     "category": "Live TV",
     "versions": [
       {
+        "version": "1.0.4.0",
+        "changelog": "Add a catch-up channel for coool.tv shows from the last 7 days.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/AndreaTrendafilov/jellyfin-plugin-coooltv/main/coooltv-jellyfin.zip",
+        "checksum": "7ff97525505d601d61a99b7929e7e194",
+        "timestamp": "2026-12-23 19:49:04"
+      },
+      {
         "version": "1.0.3.0",
         "changelog": "Start coool.tv playback by sending a string app build number and the session PATCH calls.",
         "targetAbi": "12.0.0.0",
