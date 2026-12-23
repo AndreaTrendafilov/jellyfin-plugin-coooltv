@@ -3,10 +3,18 @@
     "guid": "7c2e9a41-6b18-4f0d-9c55-2a8e1d4b90f3",
     "name": "coool.tv",
     "description": "Live TV from a paired coool.tv device.",
-    "overview": "Shows the coool.tv add-device code and plays Live TV after pairing.",
+    "overview": "Shows the coool.tv add-device code, plays Live TV, and plays the last 7 days from the guide.",
     "owner": "AndreaTrendafilov",
     "category": "Live TV",
     "versions": [
+      {
+        "version": "1.0.9.0",
+        "changelog": "Show the last 7 days in the Live TV guide and play past shows from there.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/AndreaTrendafilov/jellyfin-plugin-coooltv/main/coooltv-jellyfin.zip",
+        "checksum": "9336ae90b2880020306e2197b4255354",
+        "timestamp": "2026-12-23 18:30:35"
+      },
       {
         "version": "1.0.8.0",
         "changelog": "Serve catch-up playlists on localhost so seeking works.",
