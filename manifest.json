@@ -8,6 +8,14 @@
     "category": "Live TV",
     "versions": [
       {
+        "version": "1.0.3.0",
+        "changelog": "Start coool.tv playback by sending a string app build number and the session PATCH calls.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/AndreaTrendafilov/jellyfin-plugin-coooltv/main/coooltv-jellyfin.zip",
+        "checksum": "eb07dc8943bb8bf6a999a2ff135bc68b",
+        "timestamp": "2026-12-23 19:42:25"
+      },
+      {
         "version": "1.0.2.0",
         "changelog": "Load the coool.tv guide and refresh Live TV after pairing.",
         "targetAbi": "12.0.0.0",
