@@ -8,6 +8,14 @@
     "category": "Live TV",
     "versions": [
       {
+        "version": "1.0.10.0",
+        "changelog": "Keep each guide day to shows that start that day.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/AndreaTrendafilov/jellyfin-plugin-coooltv/main/coooltv-jellyfin.zip",
+        "checksum": "24c71b7bae5167ff0f754ce917606412",
+        "timestamp": "2026-12-23 18:33:33"
+      },
+      {
         "version": "1.0.9.0",
         "changelog": "Show the last 7 days in the Live TV guide and play past shows from there.",
         "targetAbi": "12.0.0.0",
