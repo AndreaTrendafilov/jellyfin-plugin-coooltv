@@ -8,6 +8,14 @@
     "category": "Live TV",
     "versions": [
       {
+        "version": "1.0.5.0",
+        "changelog": "Sort catch-up day folders by date.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/AndreaTrendafilov/jellyfin-plugin-coooltv/main/coooltv-jellyfin.zip",
+        "checksum": "4681c7e968ed55ca9b5aae5e606db7fb",
+        "timestamp": "2026-12-23 19:50:29"
+      },
+      {
         "version": "1.0.4.0",
         "changelog": "Add a catch-up channel for coool.tv shows from the last 7 days.",
         "targetAbi": "12.0.0.0",
